@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cozy Corner Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">Best Coffee </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="nav-toggle" aria-label="toggle navigation menu">&#9776;</button>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>Freshly Brewed Happiness</h1>
+                <p>Start your day with the perfect cup of coffee.</p>
+                <a href="#menu" class="cta-button">Explore Menu</a>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <h2>Our Signature Brews</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300x300?text=Espresso" alt="Espresso Coffee">
+                    <h3>Espresso</h3>
+                    <p>Strong and concentrated.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300x300?text=Latte" alt="Latte Coffee">
+                    <h3>Latte</h3>
+                    <p>Steamed milk with a shot of espresso.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300x300?text=Cappuccino" alt="Cappuccino Coffee">
+                    <h3>Cappuccino</h3>
+                    <p>Equal parts espresso, milk, and foam.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300x300?text=Americano" alt="Americano Coffee">
+                    <h3>Americano</h3>
+                    <p>Espresso diluted with hot water.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300x300?text=Mocha" alt="Mocha Coffee">
+                    <h3>Mocha</h3>
+                    <p>Chocolate, espresso, and steamed milk.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300x300?text=Flat+White" alt="Flat White Coffee">
+                    <h3>Flat White</h3>
+                    <p>Thin layer of velvety microfoam.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300x300?text=Cold+Brew" alt="Cold Brew Coffee">
+                    <h3>Cold Brew</h3>
+                    <p>Steeped for 12+ hours.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300x300?text=Macchiato" alt="Macchiato Coffee">
+                    <h3>Macchiato</h3>
+                    <p>Marked with a dollop of foam.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://via.placeholder.com/300x300?text=Drip+Coffee" alt="Drip Coffee">
+                    <h3>Drip Coffee</h3>
+                    <p>Our classic daily house blend.</p>
+                </div>
+            </div>
+            
+
+[Image of a 3x3 grid layout of coffee cups]
+
+        </section>
+
+        <section id="about" class="about-section">
+            <h2>Our Story</h2>
+            <p>We believe in quality beans and community. Every cup is brewed with passion.</p>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Get In Touch</h2>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit" class="cta-button">Send Message</button>
+                <p id="form-message" class="hidden"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Cozy Corner. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
